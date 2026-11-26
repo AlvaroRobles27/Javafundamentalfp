@@ -7,7 +7,7 @@ import javax.rmi.ssl.SslRMIClientSocketFactory;
  * @created 08/10/2026
  */
 public class Main {
-    public static void mian(String[]args){
+    public static void main(String[]args){
         //create three object from  "Circle" class
         Circle c1 = new Circle(2);
         Circle c2 = new Circle();
