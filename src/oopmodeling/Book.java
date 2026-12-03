@@ -35,4 +35,11 @@ public class Book {
         this.price = price;
         this.category = category;
     }
+
+    public static void main(String[] args) {
+        Book book = new Book(1, "El Quijote");
+        book.category = "Novela";
+        System.out.println("Libro: " + book.title + " | Categoría: " + book.category);
+
+    }
 }
